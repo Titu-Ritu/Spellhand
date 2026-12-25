@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spellhand: cast spells with your hands</title>
+  <meta name="description" content="A 3D browser game where you cast spells with hand signs in front of your webcam." />
+  <meta name="theme-color" content="#0b1c26" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 1l6 15-6 15-6-15z' fill='%23ffb45e'/></svg>" />
+</head>
+<body>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div id="floaters" aria-hidden="true"></div>
+  <div id="hud" hidden></div>
+  <main id="screen"></main>
+  <div id="live" class="sr" aria-live="polite"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
